@@ -8,7 +8,7 @@
 
 class Snake {
 	/** @type {Direction} */ direction = null
-	/** @type {Direction} */ oldDirection = null
+	/** @type {Direction} */ oldDirection = "right"
 
 	/**
 	 * @param {CanvasRenderingContext2D} context
@@ -218,7 +218,7 @@ class Game {
 
 			event.preventDefault()
 
-			if(!this.started) this.Start()
+			if(!this.started && this.snake.direction) this.Start()
 		})
 
 		this.playButton.addEventListener("click", event => {
