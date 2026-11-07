@@ -2,7 +2,11 @@
 
 [Português (Brasil)](README.pt-BR.md) | **English**
 
-[![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](LICENSE.md)
+<p align="center">
+	<a href="LICENSE.md">
+		<img alt="License: ISC" src="https://img.shields.io/badge/License-ISC-5271FF?style=for-the-badge">
+	</a>
+</p>
 
 Classic snake game rendered on an HTML canvas, written in plain HTML, CSS and JavaScript, with a sound effect when the snake eats. The game interface is in Brazilian Portuguese.
 

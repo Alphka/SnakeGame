@@ -2,7 +2,11 @@
 
 **Português (Brasil)** | [English](README.md)
 
-[![Licença: ISC](https://img.shields.io/badge/Licen%C3%A7a-ISC-blue.svg)](LICENSE.md)
+<p align="center">
+	<a href="LICENSE.md">
+		<img alt="Licença: ISC" src="https://img.shields.io/badge/Licen%C3%A7a-ISC-5271FF?style=for-the-badge">
+	</a>
+</p>
 
 Jogo da cobrinha clássico renderizado em um canvas HTML, escrito apenas com HTML, CSS e JavaScript, com um efeito sonoro quando a cobra come. A interface do jogo está em português do Brasil.
 
